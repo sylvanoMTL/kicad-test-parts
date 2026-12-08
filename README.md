@@ -1,3 +1,5 @@
+## This is a test
+
 # KiCad library collection
 
 This folder holds your own KiCad parts.
