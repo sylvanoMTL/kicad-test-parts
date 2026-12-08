@@ -57,7 +57,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Description" "Quad 30-V 1.2-MHz operational amplifier"
+		(property "Description" "Test Replace part"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
