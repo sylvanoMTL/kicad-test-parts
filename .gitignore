@@ -1,0 +1,11 @@
+# KiCad temporary and backup files
+*.bak
+*.bck
+*-backups
+*.kicad_prl
+*~
+_autosave-*
+*.tmp
+fp-info-cache
+~*.lck
+\#auto_saved_files#
