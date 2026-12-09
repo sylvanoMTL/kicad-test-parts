@@ -1,4 +1,4 @@
-## This is a test
+## This is a test with a second change
 
 # KiCad library collection
 
